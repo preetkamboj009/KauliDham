@@ -115,6 +115,17 @@
   .list b { font-family: var(--display); font-weight: 500; font-size: 1.12rem; }
   .list i { font-style: normal; color: var(--ink-soft); text-align: right; }
 
+  .jai { font-size: 1.25rem; font-weight: 500; color: var(--ink-soft); margin-bottom: 12px; }
+
+  /* how it reaches you */
+  .steps { padding-top: 0; }
+  .steps h2 { font-size: clamp(2.1rem, 3.8vw, 3.1rem); margin-bottom: 32px; }
+  .steps ol { list-style: none; counter-reset: step; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .steps li { counter-increment: step; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+  .steps li::before { content: counter(step); display: grid; place-items: center; width: 32px; height: 32px; margin-bottom: 16px; border-radius: 50%; background: var(--sand); font-family: var(--display); font-weight: 500; }
+  .steps b { display: block; font-family: var(--display); font-weight: 500; font-size: 1.2rem; margin-bottom: 4px; }
+  .steps p { color: var(--ink-soft); }
+
   /* dham videos */
   .dham { padding-top: 0; }
   .dham h2 { font-size: clamp(2.1rem, 3.8vw, 3.1rem); margin-bottom: 12px; }
@@ -178,6 +189,7 @@
     .hero .sub { font-size: 1.08rem; margin: 16px 0 24px; }
     .promise ul { flex-direction: column; gap: 16px; padding: 28px 0; }
     .inside .wrap { grid-template-columns: 1fr; }
+    .steps ol { grid-template-columns: 1fr; }
     .inside .poster { position: static; max-width: 440px; margin: 0 auto; }
     .list li { grid-template-columns: 1.9rem 1fr auto; gap: 8px; padding: 12px 0; }
     .list b { font-size: 1rem; }
@@ -204,6 +216,7 @@
 <header class="hero">
   <div class="wrap">
     <div>
+      <p class="jai" lang="hi">जय माता दी</p>
       <h1>Mata Rani's prasad, <span>delivered home</span></h1>
       <p class="sub">One blessed box from Maa Kali Kirpa Chonki, Kauli Dham. Everything for your ardas.</p>
       <div class="buy">
@@ -252,6 +265,17 @@
         <li><b>Vidhi Parchi</b><i>विधि की पर्ची</i></li>
       </ol>
     </div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <h2>How your box reaches you</h2>
+    <ol>
+      <li><b>You order</b><p>Pay online, or book with ₹100 and pay the rest in cash on delivery</p></li>
+      <li><b>We pack it at the Dham</b><p>Your box is prepared at Kauli Dham and leaves within 2–3 days</p></li>
+      <li><b>It reaches your door</b><p>Free delivery anywhere in India in 5–7 working days, with tracking on your phone</p></li>
+    </ol>
   </div>
 </section>
 
